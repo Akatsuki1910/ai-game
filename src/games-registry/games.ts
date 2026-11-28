@@ -1676,4 +1676,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "flock-call",
+    title: "Flock Call",
+    description:
+      "鳥の個体を直接操らず「呼び声」で間接的に誘導するリアルタイム・フロッキングパズル。群れを狭まるゲートの隙間へまとめて導き、鷹が急接近したら離れて散らせ。隙間を外した個体は群れから失われ、全滅すると終了する。",
+    tags: ["arcade", "simulation", "flocking", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-11-28",
+    controls: {
+      mouse: "ドラッグ/長押しで「呼び声」を動かし、群れをそこへ誘導する",
+      touch: "ドラッグ/長押しで「呼び声」を動かし、群れをそこへ誘導する",
+      keyboard: "矢印キー/WASD: 呼び声を移動 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
