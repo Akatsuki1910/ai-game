@@ -1692,4 +1692,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "shinai-clash",
+    title: "Shinai Clash",
+    description:
+      "面・小手・胴の3方向で相手の一撃を受け止めるリアルタイム剣道パリィ。鮮明に光る本物の構えは狙われた方向で受け、薄く揺れるフェイントには何もせず見切るのが正解。反応を誤ると一撃を受け、フェイントに釣られても一撃を受ける。見切るほど構えは速く鋭くなる。",
+    tags: ["arcade", "action", "timing", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-11-29",
+    controls: {
+      mouse: "狙われたゾーンのボタンをクリックして受ける。フェイントには触れない",
+      touch: "狙われたゾーンのボタンをタップして受ける。フェイントには触れない",
+      keyboard: "↑/W: 面 / ←/A: 小手 / →/D: 胴 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
