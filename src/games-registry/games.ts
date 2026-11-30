@@ -1708,4 +1708,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "pin-alley",
+    title: "Pin Alley",
+    description:
+      "ピンの手前からドラッグで引いて離すリアルタイム・ボーリング投球パズル。レーンの流れ(オイル)を見て打ち消すフックを選び、中央のポケットを直撃させれば連鎖で全ピンが倒れてストライクになる。全10投の合計スコアを競え。",
+    tags: ["arcade", "sports", "physics", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-11-30",
+    controls: {
+      mouse: "ボール付近を下にドラッグして引き、離すと逆方向(ピン側)へ投球",
+      touch: "ボール付近を下にドラッグして引き、指を離すと逆方向(ピン側)へ投球",
+      keyboard: "1: 直球 / 2: 左フック / 3: 右フック / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
