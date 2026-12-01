@@ -1724,4 +1724,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "hive-smoke",
+    title: "Hive Smoke",
+    description:
+      "ハチの巣に煙をかけて警戒度を下げてから蜜を収穫するリアルタイム養蜂パズル。警戒したまま収穫を試みると刺されてライフが減り、落ち着いた巣穴だけを狙えば連続収穫でコンボボーナスが伸びる。収穫を重ねるほど警戒は早く高まっていく。",
+    tags: ["arcade", "puzzle", "timing", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-01",
+    controls: {
+      mouse: "ドラッグ/長押しで煙(スモーカー)を巣穴に近づけ、離すとその場所を収穫",
+      touch: "ドラッグ/長押しで煙(スモーカー)を巣穴に近づけ、指を離すとその場所を収穫",
+      keyboard:
+        "矢印キー/WASD: スモーカーを移動 / Enter: その場で収穫 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
