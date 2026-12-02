@@ -1741,4 +1741,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "kaleido-bloom",
+    title: "Kaleido Bloom",
+    description:
+      "リングの色をタップして合わせるリアルタイム万華鏡パズル。1つのリングの配色が6枚の花びら全てへ即座に鏡写しされるので、タップで色を巡回させて「お手本」の配色に揃えよう。揃うと開花して得点、時間切れが続くとライフが尽きる。",
+    tags: ["arcade", "puzzle", "symmetry", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-02",
+    controls: {
+      mouse: "キャンバスの宝石をクリック、またはリングボタンをクリックして色を巡回",
+      touch: "キャンバスの宝石をタップ、またはリングボタンをタップして色を巡回",
+      keyboard: "1〜5: 対応するリングの色を巡回 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
