@@ -1757,4 +1757,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "culvert-keeper",
+    title: "Culvert Keeper",
+    description:
+      "地下水路の継ぎ手を回して水を導き続けるリアルタイム配管パズル。タップ/クリックで継ぎ手を90度ずつ回転させ、取水口から排水口まで水路を繋ぎ続けよう。放っておくと土砂で継ぎ手がずれて水路が切れ、切れたままだと水圧が減っていく。繋ぎ直すほど土砂崩れは頻発し速くなる。",
+    tags: ["arcade", "puzzle", "routing", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-03",
+    controls: {
+      mouse: "クリックで継ぎ手を90度回転",
+      touch: "タップで継ぎ手を90度回転",
+      keyboard: "矢印キー/WASD: 選択継ぎ手を移動 / Enter: 回転 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
