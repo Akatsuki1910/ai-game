@@ -1773,4 +1773,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "teeter-spire",
+    title: "Teeter Spire",
+    description:
+      "塔からブロックを引き抜き続けるリアルタイム・バランスパズル。無傷のうちは復元力で安定しているが、抜くほど塔は弱り、やがて自力では傾きを戻せなくなる。端は塔を傾ける向きを持ち急に引くと揺れるが、中央は安全。何本引き抜けるか。",
+    tags: ["arcade", "balance", "physics", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-04",
+    controls: {
+      mouse: "ブロックをドラッグして引き出す(端は外側へ、中央はどちらへでも)",
+      touch: "ブロックをドラッグして引き出す(端は外側へ、中央はどちらへでも)",
+      keyboard:
+        "矢印キー/WASD: 選択ブロックを移動 / Enter長押し: 引き出す / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
