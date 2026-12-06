@@ -1790,4 +1790,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "nova-graze",
+    title: "Nova Graze",
+    description:
+      "ボスの弾幕をかすらせ続けるリアルタイム弾幕回避パズル。ボスの間際(当たり判定の外・かすり判定の内)に飛び込んで一斉弾を同時にグレイズするほどオーバードライブが速く満ち、満ちたら発射して弾を一掃しボスへダメージを与えよう。近づきすぎれば被弾する諸刃の立ち回りで、倒すたびにボスは強くなる。",
+    tags: ["arcade", "shooter", "dodge", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-05",
+    controls: {
+      mouse: "ドラッグで自機を移動、OVERDRIVEボタンクリックで発射",
+      touch: "ドラッグで自機を移動、OVERDRIVEボタンタップで発射",
+      keyboard: "矢印キー/WASD: 移動 / Enter・F: OVERDRIVE発射 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
