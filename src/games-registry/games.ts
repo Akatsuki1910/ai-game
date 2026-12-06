@@ -1806,4 +1806,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "junction-call",
+    title: "Junction Call",
+    description:
+      "本線から分かれる3つの切換器を操り、流れてくる列車を色で示された4つのホームへ正しく振り分けるリアルタイム鉄道信号パズル。誤誘導するとライフが減り、連続成功でコンボボーナスが伸びる。時間が経つほど列車は速く頻繁になる。",
+    tags: ["arcade", "puzzle", "routing", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-06",
+    controls: {
+      mouse: "切換器(白い点)をクリックして上下/行き先を切り替える",
+      touch: "切換器(白い点)をタップして上下/行き先を切り替える",
+      keyboard: "1: 本線の分岐 / 2: 上の分岐先 / 3: 下の分岐先 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
