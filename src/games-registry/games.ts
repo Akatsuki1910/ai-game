@@ -1822,4 +1822,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "resonance-plate",
+    title: "Resonance Plate",
+    description:
+      "砂を振るわせる2つの周波数を指で合わせ、浮かび上がる節線(クラドニ図形)を保ち続けるリアルタイム調律パズル。ドラッグした位置がそのまま周波数になり、黄色い帯の中で安定させるほど砂は綺麗に収束する。タイムアウトでライフが減り、ラウンドを重ねるほど帯は狭く周波数の範囲も広くなる。",
+    tags: ["arcade", "puzzle", "physics", "sound", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-07",
+    controls: {
+      mouse: "ドラッグ/長押しした位置で周波数を調整、離すとニュートラルに戻る",
+      touch: "ドラッグ/長押しした位置で周波数を調整、離すとニュートラルに戻る",
+      keyboard: "矢印キー/WASD: 周波数を調整 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
