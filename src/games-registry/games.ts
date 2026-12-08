@@ -1838,4 +1838,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "hanabi-bloom",
+    title: "Hanabi Bloom",
+    description:
+      "夜空に打ち上げる花火玉の高さを読んで起爆するリアルタイム・タイミングパズル。長押しでためて離すと発射され、上昇中に光る帯の中へタイミングを合わせてタップで起爆すれば大輪の花が咲く。外すか不発で花火玉が1つ減り、咲かせるほど帯は狭く落下は速くなる。",
+    tags: ["arcade", "timing", "precision", "festival", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-08",
+    controls: {
+      mouse: "長押しで花火をため、離すと発射。上昇中にクリックで起爆",
+      touch: "長押しで花火をため、離すと発射。上昇中にタップで起爆",
+      keyboard: "Enter: 長押しでため離すと発射、飛行中に押すと起爆 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
