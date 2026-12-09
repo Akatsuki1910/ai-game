@@ -1854,4 +1854,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "outpost-siege",
+    title: "Outpost Siege",
+    description:
+      "中央のコアを自動砲台で守り続けるリアルタイム・タワーディフェンス。4本のレーンに並ぶスロットをクリック/タップで設置・強化し、迫る敵をタレットに任せて自動で撃退させよう。時間とともに敵は増え、頑丈な個体も混ざってくる。",
+    tags: ["arcade", "strategy", "defense", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-09",
+    controls: {
+      mouse: "砲台スロットをクリックして設置・強化",
+      touch: "砲台スロットをタップして設置・強化",
+      keyboard: "1〜8: 対応するスロットを設置・強化 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
