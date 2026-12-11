@@ -1886,4 +1886,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "buzzer-beater",
+    title: "Buzzer Beater",
+    description:
+      "決めるほど遠く狭くなるゴールへ放つリアルタイム・フリースロー物理パズル。ドラッグして引っ張り離すと逆方向へシュートし、バックボードに当ててから沈める「バンクショット」とノータッチの「スウィッシュ」で得点が変わる。外すとライフが減り、連続成功でコンボボーナスが伸びる。",
+    tags: ["arcade", "sports", "physics", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-11",
+    controls: {
+      mouse: "ドラッグして引っ張り、離すと逆方向へシュート",
+      touch: "ドラッグして引っ張り、離すと逆方向へシュート",
+      keyboard:
+        "←→・AD: 角度調整 / ↑↓・WS: パワー調整 / Enter: シュート / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
