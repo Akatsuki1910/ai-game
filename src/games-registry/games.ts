@@ -1870,4 +1870,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "kemari-rally",
+    title: "Kemari Rally",
+    description:
+      "落ちてくる鞠(まり)を左/中央/右のパッドで蹴り上げ続けるリアルタイム蹴鞠リフレックスパズル。光ったパッドのタイミングで蹴り返せば連続成功、違うパッドを押すか蹴り忘れると1ミス。コンボが伸びるほど重力は強く、判定の窓は狭くなる。",
+    tags: ["arcade", "reflex", "timing", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-10",
+    controls: {
+      mouse: "光ったパッドをクリックして鞠を蹴り返す",
+      touch: "光ったパッドをタップして鞠を蹴り返す",
+      keyboard: "A・←: 左 / S・↓: 中央 / D・→: 右を蹴る / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
