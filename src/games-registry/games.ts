@@ -1887,6 +1887,22 @@ export const games: GameMeta[] = [
     status: "prototype",
   },
   {
+    slug: "rune-cast",
+    title: "Rune Cast",
+    description:
+      "迫るスピリットの頭上に示されたルーン(line/zigzag/loop)をドラッグで描いて詠唱し、クリスタルに到達する前に祓うリアルタイム防衛パズル。描いた軌跡の形を認識して判定するため、ガイドをなぞるのではなく自分の手で正しい形を描く必要がある。届くたびにクリスタルの耐久が減り、時間が経つほどスピリットは増え速くなる。",
+    tags: ["arcade", "defense", "gesture", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-12",
+    controls: {
+      mouse: "ドラッグで頭上のしるしと同じ形(線/ジグザグ/円)を描いて詠唱",
+      touch: "ドラッグで頭上のしるしと同じ形(線/ジグザグ/円)を描いて詠唱",
+      keyboard: "1: line / 2: zigzag / 3: loop を直接詠唱 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
+  {
     slug: "buzzer-beater",
     title: "Buzzer Beater",
     description:
