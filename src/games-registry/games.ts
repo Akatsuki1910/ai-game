@@ -1919,4 +1919,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "ghost-frequency",
+    title: "Ghost Frequency",
+    description:
+      "手の位置で音程と音量を操るリアルタイム・テルミン演奏パズル。画面を漂うゴーストに手(オーブ)を重ね続けて音を鳴らし、音程・音量をぴったり合わせよう。離れるほど純度が減り、0になると演奏終了。フレーズを完走するたびゴーストの動きは速く、許容範囲は狭くなる。",
+    tags: ["arcade", "music", "precision", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-13",
+    controls: {
+      mouse: "ドラッグ/長押しで手(オーブ)を動かし、ゴーストに重ねて音を鳴らす",
+      touch: "ドラッグ/長押しで手(オーブ)を動かし、ゴーストに重ねて音を鳴らす",
+      keyboard: "矢印キー/WASD: 手を移動 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
