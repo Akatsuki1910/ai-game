@@ -1935,4 +1935,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "fukuwarai-flash",
+    title: "Fukuwarai Flash",
+    description:
+      "一瞬だけ見える福笑いの配置を記憶し、目隠し中に手探りで再現するリアルタイム記憶パズル。眉・目・鼻・口をドラッグで覚えた位置へ配置し、決定すると正解とのズレで採点される。平均点が低いとライフが減り、ラウンドが進むほど配置のクセは複雑に、思い出す猶予は短くなる。",
+    tags: ["arcade", "memory", "puzzle", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-14",
+    controls: {
+      mouse: "ドラッグでパーツを覚えた位置へ移動、ボタンクリックで決定/次へ",
+      touch: "ドラッグでパーツを覚えた位置へ移動、タップで決定/次へ",
+      keyboard:
+        "1〜6: パーツ選択 / 矢印キー・WASD: 選択パーツを移動 / Enter: 決定・次へ / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
