@@ -1952,4 +1952,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "marionette-strings",
+    title: "Marionette Strings",
+    description:
+      "操り人形の糸がもつれてしまった、リアルタイム平面グラフ解きパズル。結び目をドラッグして動かし、糸の交差(赤)をすべてなくせば幕が上がる。幕を越えるたびに結び目は増え、持ち時間は短くなる。",
+    tags: ["puzzle", "logic", "spatial", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-15",
+    controls: {
+      mouse: "結び目をドラッグして移動、交差をなくす",
+      touch: "結び目をドラッグして移動、交差をなくす",
+      keyboard:
+        "N: 次の結び目を選択 / 矢印キー・WASD: 選択中の結び目を移動 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
