@@ -1969,4 +1969,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "takoyaki-flip",
+    title: "Takoyaki Flip",
+    description:
+      "鉄板で同時進行するたこ焼きを順番に返し続けるリアルタイム調理パズル。焼け具合が金色の窓に入った瞬間にタップして返し、既定回数返し切れば1個完成。焦がすとライフが減り、完成を重ねるほど穴が増えて忙しくなる。",
+    tags: ["arcade", "cooking", "timing", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-16",
+    controls: {
+      mouse: "焼け具合が窓に入った穴をクリックして返す",
+      touch: "焼け具合が窓に入った穴をタップして返す",
+      keyboard: "1〜9: 対応する穴を返す / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
