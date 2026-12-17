@@ -1985,4 +1985,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "ama-dive",
+    title: "Ama Dive",
+    description:
+      "素潜りで真珠を集めるリアルタイム・リスク&リターン潜水パズル。深く潜るほど酸素の消費は速くなり、拾った真珠は水面に戻って水揚げするまで得点にならない。酸欠で意識を失う前に浮上できるか。",
+    tags: ["arcade", "survival", "risk-reward", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-17",
+    controls: {
+      mouse: "ドラッグ/長押しした方向へ泳ぐ",
+      touch: "ドラッグ/長押しした方向へ泳ぐ",
+      keyboard: "矢印キー/WASD: 泳ぐ方向を指定 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
