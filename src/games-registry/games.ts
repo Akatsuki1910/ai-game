@@ -2001,4 +2001,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "washi-flow",
+    title: "Washi Flow",
+    description:
+      "舟の中でパルプを注いで紙を漉くリアルタイム流し漉きパズル。グリッド全体の厚みを均一に保ち、注ぎすぎず途切れさせず目標の厚みへ寄せよう。7割以上のマスが帯に収まったら漉き上げて確定、外すとライフが減る。漉き上げるたびに次の紙は帯が狭くパルプも少なくなる。",
+    tags: ["puzzle", "craft", "resource", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-18",
+    controls: {
+      mouse: "ドラッグ/長押しでパルプを注ぐ、ボタンクリックで漉き上げる",
+      touch: "ドラッグ/長押しでパルプを注ぐ、ボタンタップで漉き上げる",
+      keyboard: "Enter: 漉き上げる / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
