@@ -2017,4 +2017,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "soap-slice",
+    title: "Soap Slice",
+    description:
+      "石鹸をナイフで一直線に切り分けるリアルタイム・スライスパズル。ドラッグで切ってちょうど目標の枚数に分け、均等なほど高得点。薄く切りすぎると無効、時間切れになるとライフが減る。",
+    tags: ["puzzle", "precision", "satisfying", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-19",
+    controls: {
+      mouse: "ドラッグで石鹸を横切るように切る",
+      touch: "ドラッグで石鹸を横切るように切る",
+      keyboard: "Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
