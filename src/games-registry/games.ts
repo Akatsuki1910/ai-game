@@ -2033,4 +2033,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "bonsai-wire",
+    title: "Bonsai Wire",
+    description:
+      "盆栽の枝を針金で曲げて目標のシルエットに合わせ続けるリアルタイム曲線あわせパズル。点をドラッグで左右に動かし、薄緑のお手本に一致度を近づけて「仕上げる」。失敗や時間切れでライフが減り、ラウンドを重ねるほど制御点は増え、許容誤差と時間は厳しくなる。",
+    tags: ["puzzle", "precision", "craft", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-20",
+    controls: {
+      mouse: "ドラッグで選んだ点を左右に動かして枝を曲げる、ボタンクリックで仕上げる",
+      touch: "ドラッグで選んだ点を左右に動かして枝を曲げる、ボタンタップで仕上げる",
+      keyboard:
+        "1〜5: 点を選択 / ←→・AD: 選択中の点を動かす / Enter・F: 仕上げる / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
