@@ -2033,4 +2033,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "vert-pump",
+    title: "Vert Pump",
+    description:
+      "ハーフパイプを漕ぎ続けるリアルタイム・スケートトリックパズル。中央付近でタイミングよくポンプして勢いをつけ、リップを越えて宙に浮いたら出題された矢印の順にトリックを決めろ。振れ幅を保てず往復が鈍ると落下してライフが減る。",
+    tags: ["arcade", "timing", "physics", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-21",
+    controls: {
+      mouse: "キャンバスのクリックまたはPUMPボタンで漕ぐ、宙に浮いたら方向ボタンでトリック入力",
+      touch: "キャンバスのタップまたはPUMPボタンで漕ぐ、宙に浮いたら方向ボタンでトリック入力",
+      keyboard: "Enter: ポンプ / 矢印キー・WASD: トリック入力 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
