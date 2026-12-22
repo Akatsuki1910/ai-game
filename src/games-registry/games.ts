@@ -2049,4 +2049,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "daruma-freeze",
+    title: "Daruma Freeze",
+    description:
+      "「だるまさんがころんだ」風のリアルタイム・リフレックスパズル。だるまが背を向けている間だけ長押しで走り、振り向く前兆が見えたら手を離して静止しよう。正面を向いた瞬間に動いていると見つかって振り出しに戻る。ゴールに着くたびにラウンドが進み、信号の周期は短く厳しくなる。",
+    tags: ["arcade", "reflex", "timing", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-22",
+    controls: {
+      mouse: "長押しで走る、離すと止まる",
+      touch: "長押しで走る、離すと止まる",
+      keyboard: "Enterキー長押しで走る(離すと止まる) / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
