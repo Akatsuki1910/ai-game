@@ -1,0 +1,249 @@
+@use "../../../shared/styles/variables" as v;
+@use "../../../shared/styles/mixins" as m;
+
+.stageInner {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 20%, #1a1f2b 0%, #0d0e13 72%);
+  @include m.touch-safe;
+}
+
+.canvasHost {
+  position: absolute;
+  inset: 0;
+
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.hud {
+  position: absolute;
+  top: v.$space-3;
+  left: v.$space-3;
+  right: v.$space-3;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: v.$space-2;
+  pointer-events: none;
+}
+
+.round {
+  font-family: v.$font-family-mono;
+  font-size: 0.85rem;
+  padding: v.$space-1 v.$space-3;
+  border-radius: v.$radius-sm;
+  background: rgb(0 0 0 / 40%);
+  color: v.$color-accent;
+  letter-spacing: 0.05em;
+}
+
+.lives {
+  font-size: 0.9rem;
+  padding: v.$space-1 v.$space-3;
+  border-radius: v.$radius-sm;
+  background: rgb(0 0 0 / 40%);
+  color: v.$color-danger;
+  letter-spacing: 0.05em;
+}
+
+.readouts {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -140%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: v.$space-1;
+  pointer-events: none;
+}
+
+.speedReadout {
+  font-family: v.$font-family-mono;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: v.$space-1 v.$space-4;
+  border-radius: v.$radius-lg;
+  background: rgb(0 0 0 / 45%);
+  color: v.$color-accent;
+
+  &[data-is-within="true"] {
+    color: v.$color-accent-strong;
+  }
+}
+
+.targetReadout {
+  font-family: v.$font-family-mono;
+  font-size: 0.8rem;
+  padding: v.$space-1 v.$space-3;
+  border-radius: v.$radius-sm;
+  background: rgb(0 0 0 / 35%);
+  color: v.$color-text-muted;
+}
+
+.progressRow {
+  position: absolute;
+  left: 50%;
+  bottom: v.$space-6 * 2.4;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: v.$space-2;
+  pointer-events: none;
+  width: min(420px, 84vw);
+
+  @include m.mobile {
+    bottom: v.$space-6 * 2.9;
+  }
+}
+
+.barLabel {
+  font-size: 0.7rem;
+  color: v.$color-text-muted;
+  white-space: nowrap;
+}
+
+.holdTrack,
+.timerTrack {
+  flex: 1;
+  height: 8px;
+  border-radius: v.$radius-sm;
+  background: rgb(255 255 255 / 15%);
+  overflow: hidden;
+}
+
+.holdFill {
+  height: 100%;
+  background: v.$color-accent;
+  transition: width 0.1s linear;
+}
+
+.holdFillActive {
+  background: v.$color-accent-strong;
+}
+
+.timerFill {
+  height: 100%;
+  background: v.$color-accent-strong;
+  transition: width 0.1s linear;
+}
+
+.timerFillUrgent {
+  background: v.$color-danger;
+}
+
+.tray {
+  position: absolute;
+  left: 50%;
+  bottom: v.$space-6 * 1.4;
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: v.$space-2;
+  width: min(480px, 90vw);
+  pointer-events: auto;
+
+  @include m.mobile {
+    bottom: v.$space-6 * 1.7;
+  }
+}
+
+.gearButton {
+  padding: v.$space-2 v.$space-3;
+  min-width: 48px;
+  border-radius: v.$radius-md;
+  border: 1px solid v.$color-border;
+  background: rgb(0 0 0 / 45%);
+  color: v.$color-text;
+  font-family: v.$font-family-mono;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+
+  &:hover {
+    border-color: v.$color-accent;
+  }
+
+  &[data-installed="true"] {
+    background: v.$color-accent;
+    color: #05060a;
+    border-color: v.$color-accent;
+  }
+
+  @include m.mobile {
+    padding: v.$space-2;
+    font-size: 0.8rem;
+    min-width: 42px;
+  }
+}
+
+.hint {
+  position: absolute;
+  left: v.$space-3;
+  bottom: v.$space-3;
+  font-size: 0.72rem;
+  color: v.$color-text-muted;
+  background: rgb(0 0 0 / 40%);
+  padding: v.$space-1 v.$space-2;
+  border-radius: v.$radius-sm;
+  pointer-events: none;
+  max-width: min(420px, 90vw);
+  line-height: 1.5;
+
+  @include m.mobile {
+    font-size: 0.64rem;
+    max-width: 92vw;
+  }
+}
+
+.gameOver {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: v.$space-2;
+  background: rgb(5 6 10 / 85%);
+  z-index: 5;
+  text-align: center;
+  padding: v.$space-4;
+}
+
+.gameOverTitle {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.gameOverScore {
+  font-family: v.$font-family-mono;
+  color: v.$color-accent;
+  font-size: 1.1rem;
+}
+
+.gameOverSub {
+  font-size: 0.85rem;
+  color: v.$color-text-muted;
+}
+
+.restartButton {
+  margin-top: v.$space-3;
+  padding: v.$space-2 v.$space-5;
+  border-radius: v.$radius-md;
+  border: 1px solid v.$color-accent;
+  background: transparent;
+  color: v.$color-text;
+  font-size: 0.95rem;
+  cursor: pointer;
+
+  &:hover {
+    background: v.$color-accent;
+    color: #05060a;
+  }
+}

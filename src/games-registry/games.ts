@@ -2065,4 +2065,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "cog-fit",
+    title: "Cog Fit",
+    description:
+      "歯数の違う歯車を軸にはめて、駆動歯車からの出力回転速度を目標帯に収めるリアルタイム時計修理パズル。歯数が少ないほど速く、多いほど遅く回るトレードオフを読んで正しい一枚を選び、タイムリミット内に狙った速度を保持バーが満ちるまで維持しよう。クリアするたびに目標はより速く、許容帯は狭くなる。",
+    tags: ["arcade", "puzzle", "precision", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-23",
+    controls: {
+      mouse: "歯車タイルをクリックして軸にはめ込む",
+      touch: "歯車タイルをタップして軸にはめ込む",
+      keyboard: "数字キー1〜9: 対応する歯車を装着 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
