@@ -2081,4 +2081,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "suminagashi-drift",
+    title: "Suminagashi Drift",
+    description:
+      "同心円状に広がる墨の輪を、刻々と回り続ける中から目標の角度へ合わせ続けるリアルタイム墨流しパズル。リングをつまんで回し、白い帯に色が重なったところでスタンプを押して仕上げよう。墨は時間とともに自然に蒸発し、外すとさらに失われる。柄を仕上げるほどリングは増え、許容範囲は狭くなる。",
+    tags: ["puzzle", "precision", "craft", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-24",
+    controls: {
+      mouse: "リングをドラッグして回す。右下のボタンで揃ったタイミングにスタンプ",
+      touch: "リングをドラッグして回す。右下のボタンで揃ったタイミングにスタンプ",
+      keyboard:
+        "1〜9: リングを選択 / ←→・A・D: 選択中のリングを回す / Enter: スタンプ / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
