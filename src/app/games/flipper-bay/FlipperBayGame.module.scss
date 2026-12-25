@@ -1,0 +1,178 @@
+@use "../../../shared/styles/variables" as v;
+@use "../../../shared/styles/mixins" as m;
+
+.stageInner {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 20%, #241433 0%, #0a0612 72%);
+  @include m.touch-safe;
+}
+
+.canvasHost {
+  position: absolute;
+  inset: 0;
+
+  canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.hud {
+  position: absolute;
+  top: v.$space-3;
+  right: v.$space-3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: v.$space-1;
+  pointer-events: none;
+}
+
+.hudRow {
+  font-family: v.$font-family-mono;
+  font-size: 0.85rem;
+  padding: v.$space-1 v.$space-3;
+  border-radius: v.$radius-sm;
+  background: rgb(0 0 0 / 40%);
+  color: v.$color-text;
+  letter-spacing: 0.05em;
+}
+
+.multiplierHot {
+  color: #ffd76b;
+}
+
+.hint {
+  position: absolute;
+  left: v.$space-3;
+  bottom: v.$space-3;
+  font-size: 0.75rem;
+  color: v.$color-text-muted;
+  background: rgb(0 0 0 / 40%);
+  padding: v.$space-1 v.$space-2;
+  border-radius: v.$radius-sm;
+  pointer-events: none;
+  max-width: min(320px, 60vw);
+  line-height: 1.5;
+
+  @include m.mobile {
+    font-size: 0.7rem;
+  }
+}
+
+.controls {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.flipperButton {
+  position: absolute;
+  bottom: v.$space-4;
+  width: 84px;
+  height: 84px;
+  border-radius: 999px;
+  border: 2px solid rgb(255 255 255 / 35%);
+  background: rgb(255 255 255 / 10%);
+  color: v.$color-text;
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+
+  &:active,
+  &[data-active="true"] {
+    background: v.$color-accent;
+    color: #0a0612;
+    border-color: v.$color-accent;
+  }
+}
+
+.flipperLeft {
+  left: v.$space-4;
+}
+
+.flipperRight {
+  right: v.$space-4;
+}
+
+.plungerButton {
+  position: absolute;
+  bottom: v.$space-4;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 56px;
+  border-radius: v.$radius-md;
+  border: 2px solid rgb(255 255 255 / 35%);
+  background: rgb(255 255 255 / 10%);
+  color: v.$color-text;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  pointer-events: auto;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+
+  &:disabled {
+    opacity: 0.4;
+  }
+}
+
+.plungerFill {
+  position: absolute;
+  inset: 0;
+  background: v.$color-accent;
+  opacity: 0.45;
+  transform-origin: bottom;
+  pointer-events: none;
+}
+
+.plungerLabel {
+  position: relative;
+}
+
+.gameOver {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: v.$space-3;
+  background: rgb(10 6 18 / 85%);
+  z-index: 5;
+}
+
+.gameOverTitle {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.gameOverScore {
+  font-family: v.$font-family-mono;
+  color: v.$color-accent;
+  font-size: 1.1rem;
+}
+
+.restartButton {
+  margin-top: v.$space-3;
+  padding: v.$space-2 v.$space-5;
+  border-radius: v.$radius-md;
+  border: 1px solid v.$color-accent;
+  background: transparent;
+  color: v.$color-text;
+  font-size: 0.95rem;
+  cursor: pointer;
+
+  &:hover {
+    background: v.$color-accent;
+    color: #0a0612;
+  }
+}
