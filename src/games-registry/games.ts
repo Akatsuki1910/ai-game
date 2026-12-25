@@ -2098,4 +2098,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "flipper-bay",
+    title: "Flipper Bay",
+    description:
+      "二枚のフリッパーだけでボールを捌き続けるリアルタイム・ピンボール。プランジャーで打ち出し、バンパーに当てて倍率コンボを伸ばしながらドレインに落とす前に弾き返せ。3球を使い切ったらゲーム終了。",
+    tags: ["arcade", "physics", "pinball", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-25",
+    controls: {
+      mouse: "L/Rボタンを長押しでフリッパーを操作、PLUNGERボタンを長押しでためて離すと発射",
+      touch: "L/Rボタンを長押しでフリッパーを操作、PLUNGERボタンを長押しでためて離すと発射",
+      keyboard:
+        "←・A: 左フリッパー / →・D: 右フリッパー / ↑・W長押し: プランジャー / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
