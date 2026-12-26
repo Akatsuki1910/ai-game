@@ -2098,4 +2098,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "knot-untangle",
+    title: "Knot Untangle",
+    description:
+      "頂点をサイクルと対角線で結んだグラフを、わざと散らかした状態から始めるリアルタイム結び目ほどきパズル。ノードをドラッグして位置を入れ替え、辺の交差(赤く光る線)をすべてゼロにできればラウンドクリア。ラウンドが進むほどノードと対角線が増え、解くための見取り図がどんどん複雑になる。",
+    tags: ["puzzle", "realtime", "graph"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-26",
+    controls: {
+      mouse: "ノードをドラッグして移動",
+      touch: "ノードをドラッグして移動",
+      keyboard: "Space: 一時停止 / R: ラウンドをリセット",
+    },
+    status: "prototype",
+  },
 ];
