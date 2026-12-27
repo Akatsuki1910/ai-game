@@ -2114,4 +2114,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "flick-rush",
+    title: "Flick Rush",
+    description:
+      "スマホのフリック入力(テンキー風かな入力)でお題の単語を打ち切るリアルタイム・タイピングサバイバル。行ボタンをタップであ段、上下左右へフリックでい/う/え/お段を入力し、残り時間が尽きる前に単語を打ち切ろう。打ち間違えるたびに時間が削られ、クリアするたびに単語は長く、制限時間は短くなる。",
+    tags: ["arcade", "typing", "precision", "realtime"],
+    dimension: "2d",
+    engine: "dom",
+    createdAt: "2026-12-27",
+    controls: {
+      mouse: "行ボタンをクリック(あ段)、またはドラッグした方向へフリック(い/う/え/お段)",
+      touch: "行ボタンをタップ(あ段)、またはスワイプした方向へフリック(い/う/え/お段)",
+      keyboard: "矢印キーで方向を予約し、数字キー(1〜9,0)で確定 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
