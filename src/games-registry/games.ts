@@ -2130,4 +2130,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "plank-maze",
+    title: "Plank Maze",
+    description:
+      "木製トレイを傾けて玉を転がすリアルタイム・チルトメイズ。ドラッグ/フリックでトレイを傾け、黒い落とし穴を避けながらゴールのリングまで導こう。落ちるとライフが1つ減り、クリアするたびに次の面は壁が増えて難化する。ライフが尽きるまでに何面抜けられるか。全面クリアすると周回に入り、周回するほど制限時間も厳しくなる。",
+    tags: ["arcade", "puzzle", "physics", "3d"],
+    dimension: "3d",
+    engine: "three",
+    createdAt: "2026-12-29",
+    controls: {
+      mouse: "キャンバスをドラッグした方向・距離でトレイを傾ける",
+      touch: "キャンバスをドラッグした方向・距離でトレイを傾ける",
+      keyboard: "矢印キー/WASD: トレイを傾ける / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
