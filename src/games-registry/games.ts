@@ -2146,4 +2146,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "transit-pulse",
+    title: "Transit Pulse",
+    description:
+      "固定された駅をドラッグで結んで一本の路線を伸ばし続けるリアルタイム・ミニ地下鉄パズル。乗客は丸・四角・三角いずれかの行き先を持ち、その形の駅が路線に含まれていなければ電車に拾ってもらえない。駅に乗客が溜まりすぎるとネットワークが崩壊する。届けるほど新しい駅が解放され、路線をどう伸ばすかの判断が難しくなる。",
+    tags: ["arcade", "simulation", "transit", "realtime"],
+    dimension: "2d",
+    engine: "pixi",
+    createdAt: "2026-12-30",
+    controls: {
+      mouse: "路線の端の駅からドラッグし、別の駅の上で離すと路線を伸ばす",
+      touch: "路線の端の駅からドラッグし、別の駅の上で指を離すと路線を伸ばす",
+      keyboard:
+        "1〜7: 駅を選択して路線の起点に持つ、もう一度番号キーで接続 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
