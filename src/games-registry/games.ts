@@ -2146,4 +2146,20 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "seri-call",
+    title: "Seri Call",
+    description:
+      "魚市場のせり台で仕入れて注文を仕上げるリアルタイム商い経営パズル。現れる魚に素早く値を付けて競り落とし、在庫で当日の注文を満たして売上を稼げ。見送りが3回重なるとその日は店じまい、レベルが進むほどライバルの入札は強気になる。",
+    tags: ["arcade", "management", "economy", "realtime"],
+    dimension: "2d",
+    engine: "dom",
+    createdAt: "2026-12-31",
+    controls: {
+      mouse: "スライダーをドラッグ/クリックで入札額を調整、ボタンクリックで入札を確定",
+      touch: "スライダーをドラッグして入札額を調整、ボタンタップで入札を確定",
+      keyboard: "↑↓・W/S: 入札額を増減 / Enter: 入札確定 / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
