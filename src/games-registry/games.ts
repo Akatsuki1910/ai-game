@@ -2162,4 +2162,21 @@ export const games: GameMeta[] = [
     },
     status: "prototype",
   },
+  {
+    slug: "yuki-carve",
+    title: "Yuki Carve",
+    description:
+      "氷塊から目標の彫刻だけを彫り出すリアルタイム3D彫刻パズル。ドラッグで氷塊を回転させ、緑の枠線以外をクリック/タップで彫り落とそう。枠線を誤って彫るか仕上げ時の一致度が低いと失敗、彫り進めるほど氷塊は大きく制限時間は短くなる。",
+    tags: ["puzzle", "precision", "3d", "realtime"],
+    dimension: "3d",
+    engine: "three",
+    createdAt: "2027-01-01",
+    controls: {
+      mouse: "ドラッグで氷塊を回転、クリックで枠線以外の氷を彫り落とす",
+      touch: "ドラッグで氷塊を回転、タップで枠線以外の氷を彫り落とす",
+      keyboard:
+        "矢印キー/WASD: 回転(左右=ヨー、上下=ピッチ) / Enter: 仕上げる / Space: 一時停止 / R: リセット",
+    },
+    status: "prototype",
+  },
 ];
